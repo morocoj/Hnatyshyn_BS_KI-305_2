@@ -1,4 +1,4 @@
-package KI306.Hnatyshyn.Lab2;
+package KI305.Hnatyshyn.Lab2;
 
 import java.io.FileNotFoundException;
 

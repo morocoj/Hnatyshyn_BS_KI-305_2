@@ -1,4 +1,4 @@
-package KI306.Hnatyshyn.Lab2;
+package KI305.Hnatyshyn.Lab2;
 
 import java.io.*;
 
@@ -19,14 +19,15 @@ public class Computer {
      * @throws FileNotFoundException якщо не вдалося створити файл логу
      */
     public Computer() throws FileNotFoundException {
-        cpu = new Processor("Intel Core i5", 2.5);
-        memory = new RAM(8);
-        storage = new HDD(512);
-        isPoweredOn = false;
-        fout = new PrintWriter(new File("Log.txt"));
-        fout.print("Створено екземпляр класу Computer з базовими параметрами.\n");
-        fout.flush();
-    }
+     cpu = new Processor("Intel Core i5", 2.5);
+     memory = new RAM(8);
+     storage = new HDD(512);
+     isPoweredOn = false;
+     fout = new PrintWriter(new File("Log.txt"));
+     fout.print("Створено екземпляр класу Computer з базовими параметрами.\n");
+     fout.flush();
+     }
+
 
     /**
      * Конструктор з параметрами.
